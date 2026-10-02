@@ -1,79 +1,15 @@
-# 👋 Hi, I'm Phap
+# 💫 About Me:
+💻 I'm currently working on Java Spring Boot backend projects<br>🔧 I'm building RESTful APIs with Spring Boot and MySQL<br>🌱 I'm currently learning System Design, Redis, Docker, and Microservices<br>🔐 I'm exploring Spring Security, JWT, and secure authentication<br>💬 Ask me about Java, Spring Boot, REST APIs, MySQL, and JPA/Hibernate<br>🚀 My goal is to become a professional Backend Developer
 
-💻 Backend Engineer Candidate (Java - Spring Boot)
-🎓 Computer Science
 
-I design and build backend systems with a focus on scalability, clean architecture, and performance.
-My goal is to develop production-ready services that are reliable, maintainable, and secure.
-
----
-
-## Tech Stack
-
-**Backend Engineering**
-
-* Java, Spring Boot, Spring MVC, Spring Security
-* RESTful API Design, Authentication & Authorization (JWT)
-* Layered Architecture, Clean Code principles
-
-**Data & Persistence**
-
-* MySQL (Schema Design, Indexing, Query Optimization)
-* MongoDB (Document Modeling)
-* JPA / Hibernate (ORM, Entity Relationships, Lazy/Eager Loading)
-
-**Engineering Practices**
-
-* Git (version control, branching)
-* Maven (dependency management, build lifecycle)
-* API Testing (Postman)
+# 💻 Tech Stack:
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=TrongPhapDev&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=TrongPhapDev&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=TrongPhapDev&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=TrongPhapDev&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## Engineering Mindset
-
-* Write **clean, maintainable, and testable code**
-* Design APIs with **clarity and consistency**
-* Understand trade-offs between **performance vs readability**
-* Think in terms of **scalability and real-world usage**, not just “it works”
-
----
-
-## What I’m Working On
-
-* Building backend services with **Spring Boot**
-* Implementing **secure authentication flows (JWT, Spring Security)**
-* Improving **database performance (indexing, query tuning)**
-* Learning **system design fundamentals (caching, concurrency, scaling)**
-
----
-
-## Selected Work
-
-* 🔹 **Authentication Service**
-  Designed a secure login system using JWT with role-based authorization
-
-* 🔹 **RESTful Backend System**
-  Built a layered backend architecture with Spring Boot and MySQL
-
-* 🔹 **Data Management Service**
-  Implemented CRUD operations with optimized queries and ORM mapping
-
----
-
-## Current Focus
-
-* Backend Architecture & Design Patterns
-* Performance Optimization
-* Scalable System Design (entry-level)
-
----
-
-## Contact
-
-* GitHub: https://github.com/TrongPhapDev
-* Email: trongphap.0509@gmail.com
-
----
-
-> "I don’t just write code that works — I aim to build systems that last."
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
